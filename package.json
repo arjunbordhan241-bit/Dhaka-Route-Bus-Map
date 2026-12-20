@@ -1,0 +1,19 @@
+{
+  "name": "dhaka-bus-route-map",
+  "version": "1.0.0",
+  "description": "Open-source bilingual (English & Bangla) interactive Dhaka city bus route map and trip finder.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "validate": "python3 scripts/validate_data.py",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "dhaka",
+    "bangladesh",
+    "bus-routes",
+    "transit-map",
+    "leaflet",
+    "github-pages"
+  ]
+}

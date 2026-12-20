@@ -1,0 +1,7 @@
+# Default owner for all files in the repository
+* @your-username
+
+# Data integrity & CI workflows
+/data/ @your-username
+/.github/ @your-username
+/scripts/ @your-username
