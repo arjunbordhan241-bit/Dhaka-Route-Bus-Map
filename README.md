@@ -1,6 +1,6 @@
 # Dhaka Bus Route Map
 
-An open-source, bilingual (English & বাংলা) interactive web map for exploring major Dhaka city bus routes, hubs, and direct or 1-transfer connections. Built as a zero-backend static site ready for **GitHub Pages**.
+An open-source, bilingual (English) interactive web map for exploring major Dhaka city bus routes, hubs, and direct or 1-transfer connections. Built as a zero-backend static site ready for **GitHub Pages**.
 
 ## Features
 
